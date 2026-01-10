@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+}
+
+.bg {
+  background-image: url("../../../public/anak.kecill\(1\).png");
+  height: 300px;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.heroText h1 {
+  padding-left: 20px;
+  font-size: 16px;
+  text-align: start;
+  color: #fff;
+  width: 300px;
+}
+
+.heroText h1:first-child {
+  padding-top: 120px;
+  color: #e86b3e;
+}
+
+.btn {
+  padding-left: 20px;
+}
+
+.btn button {
+  padding: 5px 10px;
+  margin-top: 10px;
+  border: 0;
+  font-size: 11px;
+  color: #fff;
+  border-radius: 7px;
+  background-color: #e86b3e;
+}
+
+@media (min-width: 768px) {
+  .bg {
+    margin: 0px 20px;
+    height: 500px;
+    border-radius: 20px;
+  }
+
+  .heroText h1 {
+    width: 600px;
+    text-align: start;
+    font-size: 25px;
+    padding-left: 60px;
+  }
+
+  .heroText h1:first-child {
+    padding-top: 200px;
+  }
+
+  .heroText h1:last-child {
+    color: #fff;
+  }
+
+  .btn {
+    padding-left: 60px;
+  }
+
+  .btn button {
+    margin-top: 20px;
+    padding: 8px 40px;
+    border: 0;
+    font-size: 13px;
+    color: #fff;
+    border-radius: 10px;
+    background-color: #e86b3e;
+  }
+
+  .btn button:hover {
+    transition: all 0.3s ease;
+    background-color: #d65e32;
+  }
+
+  .btn button:active {
+    transform: scale(1.03);
+    background-color: #edc1b1;
+    color: #d65e32;
+    transition: all 0.3s ease;
+  }
+}

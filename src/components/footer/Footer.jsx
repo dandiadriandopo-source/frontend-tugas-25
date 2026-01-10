@@ -1,3 +1,5 @@
+import "./Footer.css"
+
 function Footer({nama}) {
   return (
     <div>
@@ -6,6 +8,6 @@ function Footer({nama}) {
       </footer>
     </div>
   );
-}
+} 
 
 export default Footer

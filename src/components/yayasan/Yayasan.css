@@ -1,0 +1,23 @@
+ul.footul {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    margin-right: 40px;
+    justify-content: center;
+}
+
+img {
+    max-width: 80px;
+}
+
+@media (min-width : 768px) {
+    .yaya {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    img {
+        max-height: 80px;
+    }
+}
