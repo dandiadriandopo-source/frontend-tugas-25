@@ -4,50 +4,56 @@ import Footer from "./components/footer/Footer";
 import Hero from "./components/Hero/Hero";
 import Header from "./components/navbar/Navbar";
 import Yayasan from "./components/yayasan/Yayasan";
+import dataDonatur from "./model/data.json";
+import { useState } from "react";
 
 function App() {
+  const [search, setSearch] = useState("");
+
+  const findSearch = dataDonatur.filter((d) =>
+    d.nama.toLowerCase().includes(search)
+  );
+
+  const handleChangeSearch = (e) => {
+    setSearch(e.target.value);
+  };
+
   return (
     <div>
       <Header nama={"DonateDoIt"} />
       <Hero />
       <h2>Riwayat Donasi Terbaru</h2>
+      <div className="cari">
+        <input
+          type="text"
+          onChange={handleChangeSearch}
+          placeholder="Cari riwayat donasi ..."
+        />
+        <small>
+          {search.length === 0 ? (
+            ""
+          ) : (
+            <div>
+              Ditemukan <b style={{ color: "#e86b3e" }}>{findSearch.length} </b>
+              data untuk pencarian <b style={{ color: "#e86b3e" }}>{search}</b>
+            </div>
+          )}
+        </small>
+      </div>
       <div className="big">
-        <DataDonasi
-          nama={"Dede Pardede"}
-          nominal={3400}
-          tanggal={"09-07-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
-        <DataDonasi
-          nama={"Bagus Purwanto"}
-          nominal={90000}
-          tanggal={"11-12-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
-        <DataDonasi
-          nama={"Nana Shimura"}
-          nominal={24500}
-          tanggal={"10-10-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
-        <DataDonasi
-          nama={"Shigaraki Tomura"}
-          nominal={30000}
-          tanggal={"13-9-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
-        <DataDonasi
-          nama={"Tom Holan"}
-          nominal={1000000}
-          tanggal={"30-2-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
-        <DataDonasi
-          nama={"Herry Maguaire"}
-          nominal={3400}
-          tanggal={"10-6-2025"}
-          img={"../public/cuspic/istriGw.jpeg"}
-        />
+        {findSearch.map((donatur, index) => {
+          return (
+            <div key={index}>
+              <DataDonasi
+                nama={donatur.nama}
+                nominal={donatur.nominal}
+                tanggal={donatur.tanggal}
+                sering={donatur.sering ? true : false}
+                img={donatur.profil}
+              />
+            </div>
+          );
+        })}
       </div>
       <div className="bungkusYaya">
         <Yayasan gambar={"../../public/yayasanLogo/hi.png"} />
@@ -60,7 +66,7 @@ function App() {
         <Yayasan gambar={"../../public/yayasanLogo/rumah-yatim.png"} />
         <Yayasan gambar={"../../public/yayasanLogo/wecare.png"} />
       </div>
-        <Footer nama={"DonateDoIt"} />
+      <Footer nama={"DonateDoIt"} />
     </div>
   );
 }

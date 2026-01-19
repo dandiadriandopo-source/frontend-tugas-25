@@ -1,0 +1,86 @@
+[
+  {
+    "nama": "Benimaru",
+    "nominal": 2300000,
+    "tanggal": "12-02-2025",
+    "sering": true,
+    "profil": "../public/profpic/pic1.png"
+  },
+  {
+    "nama": "Emily",
+    "nominal": 10300000,
+    "tanggal": "11-01-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic2.png"
+  },
+  {
+    "nama": "Beli Dermawan",
+    "nominal": 200000000,
+    "tanggal": "21-01-2025",
+    "sering": true,
+    "profil": "../public/profpic/pic4.png"
+  },
+  {
+    "nama": "Ahmad Fathurrahman",
+    "nominal": 2700000,
+    "tanggal": "13-07-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic3.png"
+  },
+  {
+    "nama": "Ahmad Alwan",
+    "nominal": 100000,
+    "tanggal": "02-03-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic9.png"
+  },
+  {
+    "nama": "Muhammad Shumbul",
+    "nominal": 200000,
+    "tanggal": "23-05-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic11.png"
+  },
+  {
+    "nama": "Khidir Karawita",
+    "nominal": 2900000,
+    "tanggal": "11-01-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic6.png"
+  },
+  {
+    "nama": "Ayu Ting Ting",
+    "nominal": 91000000,
+    "tanggal": "11-08-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic8.png"
+  },
+  {
+    "nama": "Baim Wong",
+    "nominal": 7600000,
+    "tanggal": "11-06-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic5.png"
+  },
+  {
+    "nama": "Christy",
+    "nominal": 2000000,
+    "tanggal": "13-10-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic7.png"
+  },
+  {
+    "nama": "Azezee",
+    "nominal": 6700000,
+    "tanggal": "11-01-2025",
+    "sering": false,
+    "profil": "../public/profpic/pic12.png"
+  },
+  {
+    "nama": "Michie",
+    "nominal": 7400000,
+    "tanggal": "11-01-2025",
+    "sering": true,
+    "profil": "../public/profpic/pic13.png"
+  }
+]
