@@ -1,0 +1,29 @@
+.head {
+  padding: 20px 20px 0px 20px;
+  display: flex;
+}
+
+.misi,
+.visi {
+  padding: 10px;
+}
+
+.misi h3,
+.visi h3 {
+  margin-bottom: 10px;
+}
+
+h1 {
+  text-align: center;
+  padding: 0px 30px;
+  color: #e86b3e;
+}
+
+.visi p,
+.misi p {
+  text-align: justify;
+}
+
+hr {
+  margin: 30px;
+}

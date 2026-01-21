@@ -1,4 +1,5 @@
 import "./Navbar.css";
+import { NavLink } from "react-router-dom";
 
 function Navbar() {
   return (
@@ -13,9 +14,30 @@ function Navbar() {
           <p>DonateDoIt. Website Sedekah dan Donasi Terpercaya</p>
         </div>
         <ul>
-          <li>Beranda</li>
-          <li>Mulai Sedekah</li>
-          <li>Hubungi kami</li>
+          <li>
+            <NavLink
+              to={"/"}
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Home
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to={"/dashboard"}
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Dashboard
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to={"/about"}
+              className={({ isActive }) => (isActive ? "active" : "")}
+            >
+              Tentang Kami
+            </NavLink>
+          </li>
         </ul>
       </div>
     </nav>

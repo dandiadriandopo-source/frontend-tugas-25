@@ -45,8 +45,12 @@ img.logo {
 .navbar-child ul li {
   padding: 5px;
   font-size: 12px;
-  color: white;
   background-color: #e86b3e;
+}
+
+.navbar-child ul li a {
+  color: white;
+  text-decoration: none;
 }
 
 .navbar-child ul li:hover {
@@ -54,6 +58,11 @@ img.logo {
   cursor: pointer;
 }
 
+.active {
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 3px 15px !important;
+}
 @media (min-width: 768px) {
   .navbar-child {
     justify-content: space-between;
@@ -71,7 +80,7 @@ img.logo {
     margin: 0;
   }
 
-  .navbar-child ul li {
+  .navbar-child ul li a {
     background-color: white;
     color: grey;
   }
@@ -88,5 +97,13 @@ img.logo {
     border-radius: 20px 0px 0px 20px;
     padding-right: 10px;
     gap: 20px;
+  }
+
+  .navbar-child ul li {
+    background-color: white;
+  }
+
+  .navbar-child ul li a:hover {
+    color: #dc5c2d;
   }
 }

@@ -13,7 +13,7 @@ function Hero() {
           </h1>
         </div>
         <div className="btn">
-        <button>Berpartisipasi</button>
+          <button>Berpartisipasi</button>
         </div>
       </div>
     </div>
